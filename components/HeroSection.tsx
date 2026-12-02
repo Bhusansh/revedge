@@ -35,7 +35,7 @@ export function HeroSection() {
 
           <FadeIn onMount delay={0.12} y={14}>
             <h1 className="text-4xl font-bold uppercase tracking-tight text-white sm:text-5xl lg:text-6xl leading-[1.06]">
-              Motorsports Gear Built For Every Mile.
+              <span className="text-red-600">Motorsports</span> Gear Built For Every Mile.
             </h1>
           </FadeIn>
 
